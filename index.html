@@ -112,7 +112,7 @@
 </div>
 <div id="supportModal" class="modalback hidden" onclick="if(event.target===this)closeSupport()"><div class="modal"><div class="row"><h2 id="supportModalTitle">Contact Information</h2><button class="gray" onclick="closeSupport()">Close</button></div><div id="supportModalText" style="white-space:pre-wrap;line-height:1.55"></div><p id="supportModalLink" style="margin-top:14px"></p></div></div>
 <script>
-const SUPABASE_URL = "https://mqsbdvpgzueyekxrahjc.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://mqsbdvpgzueyekxrahjc.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_YQzACYpnhAYSN0w2sURqLg_OFgYkQ9x";
 let sessionToken = "", serverUser = null, adminSession = false;
 async function api(action, data={}) {

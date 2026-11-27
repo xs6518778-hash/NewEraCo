@@ -14,11 +14,11 @@
 .brand-logo{display:inline-flex;align-items:center;gap:8px;font-size:30px;font-weight:900;letter-spacing:.35px;line-height:1.1}
 .brand-logo .brand-new{color:inherit}
 .glass-co{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;padding:5px 10px 6px;border:1px solid #ffffff88;border-radius:12px;background:linear-gradient(135deg,#ffffff45,#dceaff1c);box-shadow:inset 0 1px 0 #ffffff80,0 4px 12px #081b4930;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow:hidden;color:inherit}
-.glass-co:before{content:"";position:absolute;z-index:-1;left:-45%;top:1px;width:190%;height:4px;background:linear-gradient(90deg,transparent 0%,#57a5ff 22%,#d8f2ff 36%,#2875ff 52%,#9bdcff 68%,transparent 100%);clip-path:polygon(0 55%,12% 10%,24% 85%,36% 18%,48% 82%,60% 12%,72% 78%,84% 15%,100% 55%,100% 100%,0 100%);filter:drop-shadow(0 0 4px #58aaff);animation:glassWave 5.5s linear infinite}
+.glass-co:before{content:"";position:absolute;z-index:-1;left:-45%;top:1px;width:190%;height:4px;background:linear-gradient(90deg,transparent 0%,#57a5ff 22%,#d8f2ff 36%,#2875ff 52%,#9bdcff 68%,transparent 100%);clip-path:polygon(0 55%,12% 10%,24% 85%,36% 18%,48% 82%,60% 12%,72% 78%,84% 15%,100% 55%,100% 100%,0 100%);filter:drop-shadow(0 0 4px #58aaff);animation:glassWave 3.15s linear infinite}
 @keyframes glassWave{from{transform:translateX(-18%)}to{transform:translateX(18%)}}
 .authbrand .brand-logo{font-size:34px;color:#17284e}
 .userheader{position:relative;isolation:isolate;overflow:hidden;padding-bottom:22px}
-.userheader:after{content:"";position:absolute;z-index:0;left:-8%;right:-8%;bottom:5px;height:7px;background:linear-gradient(90deg,transparent,#57a5ff,#d8f2ff,#2875ff,#9bdcff,transparent);clip-path:polygon(0 55%,8% 12%,16% 82%,24% 18%,32% 80%,40% 12%,48% 82%,56% 15%,64% 82%,72% 12%,80% 82%,88% 15%,100% 55%,100% 100%,0 100%);filter:drop-shadow(0 0 5px #58aaff);background-size:200% 100%;animation:headerWave 7s linear infinite;pointer-events:none}
+.userheader:after{content:"";position:absolute;z-index:0;left:-8%;right:-8%;bottom:5px;height:7px;background:linear-gradient(90deg,transparent,#57a5ff,#d8f2ff,#2875ff,#9bdcff,transparent);clip-path:polygon(0 55%,8% 12%,16% 82%,24% 18%,32% 80%,40% 12%,48% 82%,56% 15%,64% 82%,72% 12%,80% 82%,88% 15%,100% 55%,100% 100%,0 100%);filter:drop-shadow(0 0 5px #58aaff);background-size:200% 100%;animation:headerWave 4s linear infinite;pointer-events:none}
 @keyframes headerWave{from{background-position:0 0;transform:translateX(-2%)}to{background-position:200% 0;transform:translateX(2%)}}
 .userheader .brand-logo{font-size:25px;position:relative;z-index:1}
 .userheader .brand-logo .glass-co{border:0;background:transparent;box-shadow:none;backdrop-filter:none;padding:0;overflow:visible}
@@ -42,16 +42,50 @@
 .wave-ribbon{background-repeat:no-repeat;background-size:100% 100%;pointer-events:none}
 .glass-co{overflow:hidden;min-width:64px;min-height:39px}
 .glass-co:before,.glass-co:after{content:"";position:absolute;z-index:-1;left:-10%;top:0;width:120%;height:100%;background-repeat:no-repeat;background-size:100% 100%;pointer-events:none}
-.glass-co:before{opacity:.9;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 70' preserveAspectRatio='none'%3E%3Cpath d='M-10 42 C28 5 52 5 86 35 S142 67 178 31 S220 4 250 24' fill='none' stroke='%233bb7ff' stroke-width='5' opacity='.9'/%3E%3Cpath d='M-10 53 C30 20 52 18 88 44 S145 70 182 42 S220 20 250 34' fill='none' stroke='%23b7ecff' stroke-width='2.5' opacity='.95'/%3E%3C/svg%3E");animation:logoWaveA 8s ease-in-out infinite alternate}
-.glass-co:after{opacity:.7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 70' preserveAspectRatio='none'%3E%3Cpath d='M-10 26 C25 60 55 60 91 28 S150 0 184 30 S222 58 250 42' fill='none' stroke='%230b83e6' stroke-width='4' opacity='.85'/%3E%3Cpath d='M-10 17 C30 45 56 46 94 18 S151 -2 187 19 S223 43 250 29' fill='none' stroke='%2378d7ff' stroke-width='2'/%3E%3C/svg%3E");animation:logoWaveB 10s ease-in-out infinite alternate-reverse}
+.glass-co:before{opacity:.9;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 70' preserveAspectRatio='none'%3E%3Cpath d='M-10 42 C28 5 52 5 86 35 S142 67 178 31 S220 4 250 24' fill='none' stroke='%233bb7ff' stroke-width='5' opacity='.9'/%3E%3Cpath d='M-10 53 C30 20 52 18 88 44 S145 70 182 42 S220 20 250 34' fill='none' stroke='%23b7ecff' stroke-width='2.5' opacity='.95'/%3E%3C/svg%3E");animation:logoWaveA 4.6s ease-in-out infinite alternate}
+.glass-co:after{opacity:.7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 70' preserveAspectRatio='none'%3E%3Cpath d='M-10 26 C25 60 55 60 91 28 S150 0 184 30 S222 58 250 42' fill='none' stroke='%230b83e6' stroke-width='4' opacity='.85'/%3E%3Cpath d='M-10 17 C30 45 56 46 94 18 S151 -2 187 19 S223 43 250 29' fill='none' stroke='%2378d7ff' stroke-width='2'/%3E%3C/svg%3E");animation:logoWaveB 5.7s ease-in-out infinite alternate-reverse}
 @keyframes logoWaveA{from{transform:translateX(-5%) translateY(2px)}to{transform:translateX(5%) translateY(-2px)}}
 @keyframes logoWaveB{from{transform:translateX(5%) translateY(-2px)}to{transform:translateX(-5%) translateY(2px)}}
-.userheader:before{content:"";position:absolute;z-index:0;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 170' preserveAspectRatio='none'%3E%3Cpath d='M-30 105 C80 10 150 10 260 85 S430 160 545 75 S750 8 930 85' fill='none' stroke='%234bc2ff' stroke-width='7' opacity='.78'/%3E%3Cpath d='M-30 130 C90 42 160 38 270 105 S445 170 560 103 S760 35 930 105' fill='none' stroke='%23b5edff' stroke-width='3' opacity='.9'/%3E%3Cpath d='M-30 75 C75 145 160 145 270 70 S440 5 560 72 S770 145 930 65' fill='none' stroke='%230b8de8' stroke-width='5' opacity='.68'/%3E%3C/svg%3E");background-size:100% 100%;opacity:.72;animation:headerWaveLayers 11s ease-in-out infinite alternate;pointer-events:none}
-.userheader:after{height:100%;inset:0;bottom:auto;left:0;right:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 170' preserveAspectRatio='none'%3E%3Cpath d='M-20 118 C90 28 170 30 280 100 S450 158 565 82 S770 20 920 92' fill='none' stroke='%2375d7ff' stroke-width='2' opacity='.8'/%3E%3C/svg%3E");background-size:100% 100%;clip-path:none;opacity:.55;animation:headerWaveLayers 14s ease-in-out infinite alternate-reverse}
+.userheader:before{content:"";position:absolute;z-index:0;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 170' preserveAspectRatio='none'%3E%3Cpath d='M-30 105 C80 10 150 10 260 85 S430 160 545 75 S750 8 930 85' fill='none' stroke='%234bc2ff' stroke-width='7' opacity='.78'/%3E%3Cpath d='M-30 130 C90 42 160 38 270 105 S445 170 560 103 S760 35 930 105' fill='none' stroke='%23b5edff' stroke-width='3' opacity='.9'/%3E%3Cpath d='M-30 75 C75 145 160 145 270 70 S440 5 560 72 S770 145 930 65' fill='none' stroke='%230b8de8' stroke-width='5' opacity='.68'/%3E%3C/svg%3E");background-size:100% 100%;opacity:.72;animation:headerWaveLayers 6.3s ease-in-out infinite alternate;pointer-events:none}
+.userheader:after{height:100%;inset:0;bottom:auto;left:0;right:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 170' preserveAspectRatio='none'%3E%3Cpath d='M-20 118 C90 28 170 30 280 100 S450 158 565 82 S770 20 920 92' fill='none' stroke='%2375d7ff' stroke-width='2' opacity='.8'/%3E%3C/svg%3E");background-size:100% 100%;clip-path:none;opacity:.55;animation:headerWaveLayers 8s ease-in-out infinite alternate-reverse}
 @keyframes headerWaveLayers{from{transform:translateX(-1.5%) scaleY(.98)}to{transform:translateX(1.5%) scaleY(1.02)}}
 .userheader .brand-logo,.userheader .sub{z-index:2}
 .remember-row{display:flex;align-items:center;gap:8px;margin:0 0 12px;cursor:pointer;font-size:13px;color:#47536d}
 .remember-row input{width:17px;height:17px;margin:0;accent-color:var(--blue)}
+
+
+/* iOS-inspired layered Liquid Glass floating navigation dock */
+#userApp .usernav{
+ position:fixed;left:50%;bottom:calc(9px + env(safe-area-inset-bottom));transform:translateX(-50%);
+ width:min(680px,calc(100% - 22px));min-height:82px;padding:9px 10px;
+ display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:7px;
+ border:1px solid rgba(255,255,255,.88);border-radius:28px;
+ background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(238,246,255,.48) 48%,rgba(255,255,255,.68));
+ box-shadow:0 12px 34px rgba(20,38,72,.20),inset 0 1px 0 rgba(255,255,255,.98),inset 0 -1px 0 rgba(120,151,195,.18);
+ -webkit-backdrop-filter:blur(28px) saturate(190%);backdrop-filter:blur(28px) saturate(190%);z-index:50;overflow:visible
+}
+#userApp .usernav:before{content:"";position:absolute;inset:1px;border-radius:27px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.72),transparent 38%,rgba(255,255,255,.22) 72%,rgba(255,255,255,.58));opacity:.9}
+#userApp .usernav button{
+ position:relative;z-index:1;min-width:0;min-height:62px;margin:0;padding:7px 2px 5px;border:1px solid rgba(255,255,255,.25);border-radius:20px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+ color:#fff;background:linear-gradient(145deg,rgba(34,62,105,.78),rgba(22,39,72,.62));
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.38),inset 0 -1px 2px rgba(5,18,44,.18),0 4px 10px rgba(21,43,80,.16);
+ -webkit-backdrop-filter:blur(16px) saturate(175%);backdrop-filter:blur(16px) saturate(175%);
+ transition:transform .2s ease,background .2s ease,box-shadow .2s ease;font-size:10px;font-weight:700;letter-spacing:.1px
+}
+#userApp .usernav button:active{transform:scale(.94)}
+#userApp .usernav button.active{
+ color:#fff;background:linear-gradient(145deg,rgba(91,157,255,.96),rgba(35,91,220,.88) 55%,rgba(22,62,158,.92));
+ border-color:rgba(255,255,255,.78);box-shadow:inset 0 1px 1px rgba(255,255,255,.8),inset 0 -2px 5px rgba(9,38,112,.24),0 5px 16px rgba(35,91,220,.35)
+}
+#userApp .dock-icon{width:31px;height:31px;display:grid;place-items:center;color:#fff;font-size:17px;font-weight:900;line-height:1;text-shadow:0 1px 4px rgba(0,0,0,.22)}
+#userApp .dock-icon svg{width:29px;height:29px;display:block;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px rgba(0,0,0,.22))}
+#userApp .dock-icon.vip-icon{font-size:18px;letter-spacing:-.8px;font-style:italic}
+#userApp .dock-label{font-size:10px;line-height:1.1;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.3);white-space:nowrap}
+#userApp{padding-bottom:112px}
+#userApp .footnote{padding-bottom:24px}
+@media(max-width:420px){#userApp .usernav{width:calc(100% - 16px);bottom:calc(7px + env(safe-area-inset-bottom));padding:8px 7px;gap:5px;border-radius:25px}#userApp .usernav button{min-height:59px;border-radius:17px}#userApp .dock-icon{width:29px;height:29px}#userApp .dock-icon svg{width:27px;height:27px}#userApp .dock-label{font-size:9px}}
+@media(prefers-reduced-motion:reduce){#userApp .usernav button{transition:none}}
 
 </style></head>
 <body>
@@ -88,7 +122,13 @@
   <section id="servicePage" class="hidden"><div class="card"><h2>Customer Service</h2><p class="muted">Tap below to view the administrator's contact information.</p><button class="supportbtn" onclick="openSupport()">▣ &nbsp; Contact Information</button></div></section>
   <section id="accountPage" class="hidden"><div class="card"><h2>My Account</h2><p id="accountInfo"></p><button class="full danger" onclick="logout()">Log Out</button></div></section>
  </main>
- <nav class="usernav"><button class="active" data-page="home" onclick="userPage('home')"><span class="ico">⌂</span>Home</button><button data-page="order" onclick="userPage('order')"><span class="ico">▤</span>Orders</button><button data-page="level" onclick="userPage('level')"><span class="ico">♛</span>Level</button><button data-page="service" onclick="userPage('service')"><span class="ico">☏</span>Service</button><button data-page="account" onclick="userPage('account')"><span class="ico">●</span>Account</button></nav>
+ <nav class="usernav" aria-label="User navigation">
+  <button class="active" data-page="home" onclick="userPage('home')" aria-label="Home"><span class="dock-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span><span class="dock-label">Home</span></button>
+  <button data-page="order" onclick="userPage('order')" aria-label="Orders"><span class="dock-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8l2 3h3v14H3V7h3z"/><path d="M8 4v4h8V4M7 13h2m2 0h6M7 17h2m2 0h4"/><path d="m16 12 1.5 1.5L20 11"/></svg></span><span class="dock-label">Orders</span></button>
+  <button data-page="level" onclick="userPage('level')" aria-label="Level"><span class="dock-icon vip-icon">VIP</span><span class="dock-label">Level</span></button>
+  <button data-page="service" onclick="userPage('service')" aria-label="Service"><span class="dock-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13v-2a9 9 0 0 1 18 0v2"/><path d="M3 13h3v6H5a2 2 0 0 1-2-2zm18 0h-3v6h1a2 2 0 0 0 2-2z"/><circle cx="12" cy="10" r="2.5"/><path d="M7.5 20c.7-2.2 2.2-3.3 4.5-3.3s3.8 1.1 4.5 3.3"/></svg></span><span class="dock-label">Service</span></button>
+  <button data-page="account" onclick="userPage('account')" aria-label="Account"><span class="dock-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21c.5-4.2 3-6.3 7.5-6.3s7 2.1 7.5 6.3"/></svg></span><span class="dock-label">Account</span></button>
+ </nav>
  <div class="footnote">Demo interface only · No real financial transactions</div>
 </div>
 
